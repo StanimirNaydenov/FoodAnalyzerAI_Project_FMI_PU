@@ -1,0 +1,1 @@
+Tasks 1 through 3 have been completed; however, for task 2, the 2.0 Flash model had to be replaced with the 3.8 Flash model, as the system indicated that version 2.0 is outdated and failed to display any output.
